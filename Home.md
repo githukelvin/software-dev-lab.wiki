@@ -69,4 +69,4 @@ To mitigate these risks, a thorough assessment of security measures, user testin
 
 ## FlowChart diagram
 
-![flowchart](https://github.com/githukelvin/software-dev-lab/blob/main/Diagrams/flowchart.drawio.png)
+![dark flowchart](https://github.com/githukelvin/software-dev-lab/blob/main/Diagrams/flowchart.drawio.png)
