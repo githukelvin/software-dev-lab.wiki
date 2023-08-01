@@ -65,4 +65,8 @@ To mitigate these risks, a thorough assessment of security measures, user testin
 
 ## Sequence diagram
 
-![architectural diagrams](https://github.com/githukelvin/software-dev-lab/blob/main/Diagrams/SequenceDiagram.png)
+![Sequence diagrams](https://github.com/githukelvin/software-dev-lab/blob/main/Diagrams/SequenceDiagram.png)
+
+## FlowChart diagram
+
+![flowchart](https://github.com/githukelvin/software-dev-lab/blob/main/Diagrams/flowchart.drawio.png)
